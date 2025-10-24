@@ -1,4 +1,4 @@
-package org.jetbrains.plugins.template
+package com.github.nadiatarashkevich.keycodestest2
 
 import com.intellij.DynamicBundle
 import org.jetbrains.annotations.NonNls
